@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/12/23 13:20:35.000.831,=C:\Users\No1\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/12/23 13:29:01.000.515,C:\Users\No1\Documents\Embarcadero\Studio\Projects\Unit1.dfm=C:\Users\No1\Documents\Embarcadero\Studio\Projects\pwgen2\Unit1.dfm</Transaction>
+    <Transaction>2025/12/23 13:29:01.000.515,C:\Users\No1\Documents\Embarcadero\Studio\Projects\Unit1.pas=C:\Users\No1\Documents\Embarcadero\Studio\Projects\pwgen2\Unit1.pas</Transaction>
+    <Transaction>2025/12/23 13:29:02.000.428,C:\Users\No1\Documents\Embarcadero\Studio\Projects\Project1.dproj=C:\Users\No1\Documents\Embarcadero\Studio\Projects\pwgen2\Project1.dproj</Transaction>
+    <Transaction>2025/12/23 13:48:56.000.517,=C:\Users\No1\Documents\Embarcadero\Studio\Projects\pwgen2\Unit2.pas</Transaction>
+    <Transaction>2025/12/23 13:49:13.000.838,C:\Users\No1\Documents\Embarcadero\Studio\Projects\pwgen2\Unit2.pas=C:\Users\No1\Documents\Embarcadero\Studio\Projects\pwgen2\ufrmHistory.pas</Transaction>
+    <Transaction>2025/12/23 13:49:13.000.838,C:\Users\No1\Documents\Embarcadero\Studio\Projects\pwgen2\Unit2.dfm=C:\Users\No1\Documents\Embarcadero\Studio\Projects\pwgen2\ufrmHistory.dfm</Transaction>
+  </Transactions>
+</BorlandProject>
